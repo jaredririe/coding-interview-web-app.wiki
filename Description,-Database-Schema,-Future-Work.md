@@ -11,7 +11,7 @@ It is not uncommon for students in majors like Computer Science and Engineering 
 * Allow user to enter code instead of plain text (WYSIWYG editor)
 * Vote on the solutions others have written. In a manner similar to stackoverflow, the best solutions will move to the top as they are voted on.
 
-Implementation Details:
+**Implementation Details**
 * Front end uses React
 * Back end stores data in MongoDB
 * Supports an authenticated REST interface as an API for the back end
