@@ -1,11 +1,29 @@
-Features for Coding Interview Web Application:
-* The main portion of the website will allow users to add questions
-* write solutions to posted questions
-* vote on the solutions others have written. In a manner similar to stackoverflow, the best solutions will move to the top as they are voted on.
-* profile page for editing information and adding profile picture. Includes list of starred questions. 
+### Coding Interview Web Application
 
-Potential Features (if time allows):
+## Description
+**Motivation**
+It is not uncommon for students in majors like Computer Science and Engineering to get noticed by top tech employers. Many students interview with Google, Microsoft, and countless others. In deciding who to hire, these companies all share one thing: the coding interview. Anyone who has been asked to write code during an interview can tell you that it can be rather daunting. Having to come up with a correct and efficient algorithm to solve some contrived problem as fast as possible makes any other kind of interview sound like a joke. Even the best programmers find these kind of interviews difficult. Writing code without references or documentation is just about as unnatural as it gets, but in order to land your dream job, it’s a skill you have to master.
+
+**Features**
+* The main portion of the website will allow users to add questions
+* Clicking on a question brings up a page that shows answers to that question
+* Write solutions to posted questions
+* Allow user to enter code instead of plain text (WYSIWYG editor)
+* Vote on the solutions others have written. In a manner similar to stackoverflow, the best solutions will move to the top as they are voted on.
+
+Implementation Details:
+* Front end uses React
+* Back end stores data in MongoDB
+* Supports an authenticated REST interface as an API for the back end
+
+## Database Schema
+JSON Document Structure
+`JSON`
+
+## Future Work
+Features to be implemented:
 * Users can request to receive notifications when someone answers a question they post, a comment has added to their solutions, a new resource has been added, etc. 
-* star questions for later reference
-* Allow user to enter code instead of plain text (interface with some plugin) WISIWYG
+* Star questions for later reference
+* Profile page for editing information and adding profile picture. Includes list of starred questions. 
 * Add functionality for comments on answers and questions. 
+* Include a reference page with links to language-specific review sheets, book recommendations, and other helpful web pages. 
