@@ -1,4 +1,4 @@
-### Coding Interview Web Application
+# Coding Interview Web Application
 
 ## Description
 **Motivation**
