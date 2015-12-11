@@ -1,5 +1,3 @@
-# Coding Interview Web Application
-
 ## Description
 **Motivation**
 It is not uncommon for students in majors like Computer Science and Engineering to get noticed by top tech employers. Many students interview with Google, Microsoft, and countless others. In deciding who to hire, these companies all share one thing: the coding interview. Anyone who has been asked to write code during an interview can tell you that it can be rather daunting. Having to come up with a correct and efficient algorithm to solve some contrived problem as fast as possible makes any other kind of interview sound like a joke. Even the best programmers find these kind of interviews difficult. Writing code without references or documentation is just about as unnatural as it gets, but in order to land your dream job, it’s a skill you have to master.
