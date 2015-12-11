@@ -17,8 +17,38 @@ It is not uncommon for students in majors like Computer Science and Engineering 
 * Supports an authenticated REST interface as an API for the back end
 
 ## Database Schema
-JSON Document Structure
-`JSON`
+User
+```
+var userSchema = new Schema({
+  name: String,
+  username: {type: String, index: true, unique: true},
+  password_hash: String,
+});
+```
+
+Question
+```
+var questionSchema = new Schema({
+  user: {type: ObjectId, ref: 'users'},
+  name: {type: String, default: "<username>"},
+  header: String,
+  body: String,
+  timestamp: {type: Date, default: Date.now},
+});
+```
+Answer
+```
+var answerSchema = new Schema({
+  user: {type: ObjectId, ref: 'users'},
+  name: String,
+  questionID: {type: ObjectId, ref: 'questions'},
+  body: String,
+  timestamp: {type: Date, default: Date.now},
+  votes: {type: Number, default: 0}
+});
+```
+
+
 
 ## Future Work
 Features to be implemented:
