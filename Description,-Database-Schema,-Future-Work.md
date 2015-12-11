@@ -8,7 +8,6 @@ It is not uncommon for students in majors like Computer Science and Engineering 
 * The main portion of the website will allow users to add questions
 * Clicking on a question brings up a page that shows answers to that question
 * Write solutions to posted questions
-* Allow user to enter code instead of plain text (WYSIWYG editor)
 * Vote on the solutions others have written. In a manner similar to stackoverflow, the best solutions will move to the top as they are voted on.
 
 **Implementation Details**
@@ -52,8 +51,10 @@ var answerSchema = new Schema({
 
 ## Future Work
 Features to be implemented:
+* Allow user to enter code instead of plain text (WYSIWYG editor)
 * Users can request to receive notifications when someone answers a question they post, a comment has added to their solutions, a new resource has been added, etc. 
 * Star questions for later reference
 * Profile page for editing information and adding profile picture. Includes list of starred questions. 
 * Add functionality for comments on answers and questions. 
 * Include a reference page with links to language-specific review sheets, book recommendations, and other helpful web pages. 
+* User should only be able to vote on an answer once. User should not be able to vote on their own answer. 
