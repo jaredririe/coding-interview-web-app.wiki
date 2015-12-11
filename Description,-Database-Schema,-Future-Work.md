@@ -9,6 +9,7 @@ It is not uncommon for students in majors like Computer Science and Engineering 
 * Clicking on a question brings up a page that shows answers to that question
 * Write solutions to posted questions
 * Vote on the solutions others have written. In a manner similar to stackoverflow, the best solutions will move to the top as they are voted on.
+* Most recent questions are placed at the top of the question list.
 
 **Implementation Details**
 * Front end uses React
@@ -47,8 +48,6 @@ var answerSchema = new Schema({
 });
 ```
 
-
-
 ## Future Work
 Features to be implemented:
 * Allow user to enter code instead of plain text (WYSIWYG editor)
@@ -57,4 +56,6 @@ Features to be implemented:
 * Profile page for editing information and adding profile picture. Includes list of starred questions. 
 * Add functionality for comments on answers and questions. 
 * Include a reference page with links to language-specific review sheets, book recommendations, and other helpful web pages. 
-* User should only be able to vote on an answer once. User should not be able to vote on their own answer. 
+
+Bug Fixes:
+* Users should only be able to vote on an answer once. Users should not be able to vote on their own answer. 
