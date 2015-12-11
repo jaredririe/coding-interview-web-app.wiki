@@ -17,7 +17,8 @@ It is not uncommon for students in majors like Computer Science and Engineering 
 * Supports an authenticated REST interface as an API for the back end
 
 ## Database Schema
-User
+####User
+A user includes the `name` of the user is shown when asking or answering questions. `username` and `password` are used for login only. 
 ```
 var userSchema = new Schema({
   name: String,
@@ -26,17 +27,19 @@ var userSchema = new Schema({
 });
 ```
 
-Question
+####Question
+A question is a `header` with an included `body`. It also stores the `user` who posted the question.
 ```
 var questionSchema = new Schema({
   user: {type: ObjectId, ref: 'users'},
-  name: {type: String, default: "<username>"},
+  name: {type: String, default: "<user's name>"},
   header: String,
   body: String,
   timestamp: {type: Date, default: Date.now},
 });
 ```
-Answer
+####Answer
+An answer is a `body` and number of `votes` associated with some `questionID`. ONE question can have MANY answers (one-to-many relationship).  
 ```
 var answerSchema = new Schema({
   user: {type: ObjectId, ref: 'users'},
